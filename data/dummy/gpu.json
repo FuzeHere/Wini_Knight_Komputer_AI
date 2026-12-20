@@ -1,0 +1,922 @@
+[
+  {
+    "part_id": "GPU-0001",
+    "nama": "ASUS GTX 1650 Eagle OC 4GB",
+    "brand": "ASUS",
+    "kategori": "gpu",
+    "harga": 1950000,
+    "stok": 30,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "GTX 1650",
+      "vram_gb": 4,
+      "tdp_watt": 75,
+      "length_mm": 174,
+      "recommended_psu_watt": 400
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0002",
+    "nama": "ASRock RX 6500 XT Pulse 4GB",
+    "brand": "ASRock",
+    "kategori": "gpu",
+    "harga": 2050000,
+    "stok": 20,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 6500 XT",
+      "vram_gb": 4,
+      "tdp_watt": 107,
+      "length_mm": 232,
+      "recommended_psu_watt": 450
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0003",
+    "nama": "MSI RX 6600 Eagle OC 8GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 3150000,
+    "stok": 14,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 6600",
+      "vram_gb": 8,
+      "tdp_watt": 132,
+      "length_mm": 250,
+      "recommended_psu_watt": 500
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0004",
+    "nama": "MSI RTX 3050 Twin Edge 8GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 3250000,
+    "stok": 31,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 3050",
+      "vram_gb": 8,
+      "tdp_watt": 130,
+      "length_mm": 201,
+      "recommended_psu_watt": 500
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0005",
+    "nama": "Galax RTX 3060 Ventus 2X 12GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 4400000,
+    "stok": 32,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 3060",
+      "vram_gb": 12,
+      "tdp_watt": 170,
+      "length_mm": 233,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0006",
+    "nama": "Sapphire RX 7600 Ventus 2X 8GB",
+    "brand": "Sapphire",
+    "kategori": "gpu",
+    "harga": 4900000,
+    "stok": 30,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 7600",
+      "vram_gb": 8,
+      "tdp_watt": 165,
+      "length_mm": 226,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0007",
+    "nama": "Inno3D RTX 4060 Pulse 8GB",
+    "brand": "Inno3D",
+    "kategori": "gpu",
+    "harga": 5700000,
+    "stok": 13,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 4060",
+      "vram_gb": 8,
+      "tdp_watt": 115,
+      "length_mm": 216,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0008",
+    "nama": "Zotac RTX 4060 Ti Dual 8GB",
+    "brand": "Zotac",
+    "kategori": "gpu",
+    "harga": 6950000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4060 Ti",
+      "vram_gb": 8,
+      "tdp_watt": 160,
+      "length_mm": 245,
+      "recommended_psu_watt": 600
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0009",
+    "nama": "ASRock RX 7700 XT Gaming OC 12GB",
+    "brand": "ASRock",
+    "kategori": "gpu",
+    "harga": 8150000,
+    "stok": 20,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 7700 XT",
+      "vram_gb": 12,
+      "tdp_watt": 245,
+      "length_mm": 287,
+      "recommended_psu_watt": 700
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0010",
+    "nama": "Gigabyte RTX 4070 Gaming OC 12GB",
+    "brand": "Gigabyte",
+    "kategori": "gpu",
+    "harga": 9350000,
+    "stok": 7,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 4070",
+      "vram_gb": 12,
+      "tdp_watt": 200,
+      "length_mm": 315,
+      "recommended_psu_watt": 650
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0011",
+    "nama": "Galax RTX 4070 Super Eagle OC 12GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 11100000,
+    "stok": 23,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 4070 Super",
+      "vram_gb": 12,
+      "tdp_watt": 220,
+      "length_mm": 276,
+      "recommended_psu_watt": 700
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0012",
+    "nama": "ASUS RX 7800 XT Ventus 2X 16GB",
+    "brand": "ASUS",
+    "kategori": "gpu",
+    "harga": 9800000,
+    "stok": 18,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 7800 XT",
+      "vram_gb": 16,
+      "tdp_watt": 263,
+      "length_mm": 272,
+      "recommended_psu_watt": 750
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0013",
+    "nama": "Galax RTX 4070 Ti Super Fighter 16GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 14650000,
+    "stok": 20,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4070 Ti Super",
+      "vram_gb": 16,
+      "tdp_watt": 285,
+      "length_mm": 329,
+      "recommended_psu_watt": 750
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0014",
+    "nama": "Sapphire RX 7900 XT Gaming OC 20GB",
+    "brand": "Sapphire",
+    "kategori": "gpu",
+    "harga": 13450000,
+    "stok": 5,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 7900 XT",
+      "vram_gb": 20,
+      "tdp_watt": 315,
+      "length_mm": 338,
+      "recommended_psu_watt": 800
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0015",
+    "nama": "Zotac RTX 4080 Super Fighter 16GB",
+    "brand": "Zotac",
+    "kategori": "gpu",
+    "harga": 18050000,
+    "stok": 11,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4080 Super",
+      "vram_gb": 16,
+      "tdp_watt": 320,
+      "length_mm": 340,
+      "recommended_psu_watt": 850
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0016",
+    "nama": "Inno3D GTX 1650 Pulse 4GB",
+    "brand": "Inno3D",
+    "kategori": "gpu",
+    "harga": 2350000,
+    "stok": 27,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "GTX 1650",
+      "vram_gb": 4,
+      "tdp_watt": 75,
+      "length_mm": 216,
+      "recommended_psu_watt": 400
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0017",
+    "nama": "Gigabyte RX 6500 XT Ventus 2X 4GB",
+    "brand": "Gigabyte",
+    "kategori": "gpu",
+    "harga": 1950000,
+    "stok": 30,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 6500 XT",
+      "vram_gb": 4,
+      "tdp_watt": 107,
+      "length_mm": 210,
+      "recommended_psu_watt": 450
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0018",
+    "nama": "MSI RX 6600 Ventus 2X 8GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 3100000,
+    "stok": 28,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 6600",
+      "vram_gb": 8,
+      "tdp_watt": 132,
+      "length_mm": 203,
+      "recommended_psu_watt": 500
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0019",
+    "nama": "MSI RTX 3050 Pulse 8GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 3600000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 3050",
+      "vram_gb": 8,
+      "tdp_watt": 130,
+      "length_mm": 236,
+      "recommended_psu_watt": 500
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0020",
+    "nama": "Galax RTX 3060 Twin Edge 12GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 5000000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 3060",
+      "vram_gb": 12,
+      "tdp_watt": 170,
+      "length_mm": 288,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0021",
+    "nama": "PowerColor RX 7600 Twin Edge 8GB",
+    "brand": "PowerColor",
+    "kategori": "gpu",
+    "harga": 4200000,
+    "stok": 5,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 7600",
+      "vram_gb": 8,
+      "tdp_watt": 165,
+      "length_mm": 240,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0022",
+    "nama": "Zotac RTX 4060 Twin Edge 8GB",
+    "brand": "Zotac",
+    "kategori": "gpu",
+    "harga": 5300000,
+    "stok": 29,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 4060",
+      "vram_gb": 8,
+      "tdp_watt": 115,
+      "length_mm": 236,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0023",
+    "nama": "Gigabyte RTX 4060 Ti Pulse 8GB",
+    "brand": "Gigabyte",
+    "kategori": "gpu",
+    "harga": 6700000,
+    "stok": 14,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4060 Ti",
+      "vram_gb": 8,
+      "tdp_watt": 160,
+      "length_mm": 281,
+      "recommended_psu_watt": 600
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0024",
+    "nama": "PowerColor RX 7700 XT TUF 12GB",
+    "brand": "PowerColor",
+    "kategori": "gpu",
+    "harga": 7350000,
+    "stok": 19,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 7700 XT",
+      "vram_gb": 12,
+      "tdp_watt": 245,
+      "length_mm": 269,
+      "recommended_psu_watt": 700
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0025",
+    "nama": "MSI RTX 4070 Ventus 2X 12GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 9550000,
+    "stok": 25,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 4070",
+      "vram_gb": 12,
+      "tdp_watt": 200,
+      "length_mm": 295,
+      "recommended_psu_watt": 650
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0026",
+    "nama": "MSI RTX 4070 Super Fighter 12GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 9900000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4070 Super",
+      "vram_gb": 12,
+      "tdp_watt": 220,
+      "length_mm": 319,
+      "recommended_psu_watt": 700
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0027",
+    "nama": "Sapphire RX 7800 XT Twin Edge 16GB",
+    "brand": "Sapphire",
+    "kategori": "gpu",
+    "harga": 9250000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 7800 XT",
+      "vram_gb": 16,
+      "tdp_watt": 263,
+      "length_mm": 279,
+      "recommended_psu_watt": 750
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0028",
+    "nama": "MSI RTX 4070 Ti Super Fighter 16GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 14900000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4070 Ti Super",
+      "vram_gb": 16,
+      "tdp_watt": 285,
+      "length_mm": 329,
+      "recommended_psu_watt": 750
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0029",
+    "nama": "ASRock RX 7900 XT TUF 20GB",
+    "brand": "ASRock",
+    "kategori": "gpu",
+    "harga": 14400000,
+    "stok": 9,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 7900 XT",
+      "vram_gb": 20,
+      "tdp_watt": 315,
+      "length_mm": 325,
+      "recommended_psu_watt": 800
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0030",
+    "nama": "Galax RTX 4080 Super TUF 16GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 19450000,
+    "stok": 3,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4080 Super",
+      "vram_gb": 16,
+      "tdp_watt": 320,
+      "length_mm": 360,
+      "recommended_psu_watt": 850
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0031",
+    "nama": "Gigabyte GTX 1650 Gaming OC 4GB",
+    "brand": "Gigabyte",
+    "kategori": "gpu",
+    "harga": 1700000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "GTX 1650",
+      "vram_gb": 4,
+      "tdp_watt": 75,
+      "length_mm": 216,
+      "recommended_psu_watt": 400
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0032",
+    "nama": "MSI RX 6500 XT Gaming OC 4GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 2200000,
+    "stok": 14,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 6500 XT",
+      "vram_gb": 4,
+      "tdp_watt": 107,
+      "length_mm": 192,
+      "recommended_psu_watt": 450
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0033",
+    "nama": "Sapphire RX 6600 Pulse 8GB",
+    "brand": "Sapphire",
+    "kategori": "gpu",
+    "harga": 2950000,
+    "stok": 28,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 6600",
+      "vram_gb": 8,
+      "tdp_watt": 132,
+      "length_mm": 226,
+      "recommended_psu_watt": 500
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0034",
+    "nama": "Inno3D RTX 3050 Dual 8GB",
+    "brand": "Inno3D",
+    "kategori": "gpu",
+    "harga": 3050000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 3050",
+      "vram_gb": 8,
+      "tdp_watt": 130,
+      "length_mm": 245,
+      "recommended_psu_watt": 500
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0035",
+    "nama": "Galax RTX 3060 Fighter 12GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 5050000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 3060",
+      "vram_gb": 12,
+      "tdp_watt": 170,
+      "length_mm": 265,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0036",
+    "nama": "ASRock RX 7600 TUF 8GB",
+    "brand": "ASRock",
+    "kategori": "gpu",
+    "harga": 4200000,
+    "stok": 21,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 7600",
+      "vram_gb": 8,
+      "tdp_watt": 165,
+      "length_mm": 271,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0037",
+    "nama": "Gigabyte RTX 4060 TUF 8GB",
+    "brand": "Gigabyte",
+    "kategori": "gpu",
+    "harga": 5500000,
+    "stok": 32,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4060",
+      "vram_gb": 8,
+      "tdp_watt": 115,
+      "length_mm": 226,
+      "recommended_psu_watt": 550
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0038",
+    "nama": "Galax RTX 4060 Ti TUF 8GB",
+    "brand": "Galax",
+    "kategori": "gpu",
+    "harga": 6350000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4060 Ti",
+      "vram_gb": 8,
+      "tdp_watt": 160,
+      "length_mm": 266,
+      "recommended_psu_watt": 600
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0039",
+    "nama": "Gigabyte RX 7700 XT Eagle OC 12GB",
+    "brand": "Gigabyte",
+    "kategori": "gpu",
+    "harga": 6850000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RX 7700 XT",
+      "vram_gb": 12,
+      "tdp_watt": 245,
+      "length_mm": 283,
+      "recommended_psu_watt": 700
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0040",
+    "nama": "Zotac RTX 4070 TUF 12GB",
+    "brand": "Zotac",
+    "kategori": "gpu",
+    "harga": 9250000,
+    "stok": 19,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "chipset": "RTX 4070",
+      "vram_gb": 12,
+      "tdp_watt": 200,
+      "length_mm": 306,
+      "recommended_psu_watt": 650
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0041",
+    "nama": "MSI RTX 4070 Super Ventus 2X 12GB",
+    "brand": "MSI",
+    "kategori": "gpu",
+    "harga": 10300000,
+    "stok": 35,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RTX 4070 Super",
+      "vram_gb": 12,
+      "tdp_watt": 220,
+      "length_mm": 285,
+      "recommended_psu_watt": 700
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "GPU-0042",
+    "nama": "ASRock RX 7800 XT Gaming OC 16GB",
+    "brand": "ASRock",
+    "kategori": "gpu",
+    "harga": 8350000,
+    "stok": 32,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "chipset": "RX 7800 XT",
+      "vram_gb": 16,
+      "tdp_watt": 263,
+      "length_mm": 273,
+      "recommended_psu_watt": 750
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing",
+      "streaming"
+    ]
+  }
+]

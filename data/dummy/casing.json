@@ -1,0 +1,979 @@
+[
+  {
+    "part_id": "CAS-0001",
+    "nama": "Lian Li Forge M Mini Tower Black ARGB",
+    "brand": "Lian Li",
+    "kategori": "casing",
+    "harga": 410000,
+    "stok": 24,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 294,
+      "max_cooler_height_mm": 154,
+      "fans_included": 2,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0002",
+    "nama": "Paradox Gaming H5 Flow mATX Airflow White ARGB",
+    "brand": "Paradox Gaming",
+    "kategori": "casing",
+    "harga": 590000,
+    "stok": 34,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 316,
+      "max_cooler_height_mm": 160,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0003",
+    "nama": "Montech Lancool 216 Mid Tower Black",
+    "brand": "Montech",
+    "kategori": "casing",
+    "harga": 970000,
+    "stok": 11,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 340,
+      "max_cooler_height_mm": 163,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0004",
+    "nama": "Corsair CH370 Mid Tower Pro White ARGB",
+    "brand": "Corsair",
+    "kategori": "casing",
+    "harga": 1790000,
+    "stok": 6,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 400,
+      "max_cooler_height_mm": 167,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0005",
+    "nama": "Paradox Gaming Lancool 216 Dual Chamber White",
+    "brand": "Paradox Gaming",
+    "kategori": "casing",
+    "harga": 2380000,
+    "stok": 2,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 439,
+      "max_cooler_height_mm": 172,
+      "fans_included": 6,
+      "psu_shroud": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "CAS-0006",
+    "nama": "Cooler Master Air 903 SFF ITX White",
+    "brand": "Cooler Master",
+    "kategori": "casing",
+    "harga": 1200000,
+    "stok": 15,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ITX"
+      ],
+      "max_gpu_length_mm": 313,
+      "max_cooler_height_mm": 143,
+      "fans_included": 2,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CAS-0007",
+    "nama": "DeepCool O11 Dynamic Mini Tower Black",
+    "brand": "DeepCool",
+    "kategori": "casing",
+    "harga": 350000,
+    "stok": 23,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 303,
+      "max_cooler_height_mm": 150,
+      "fans_included": 0,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0008",
+    "nama": "NZXT CH370 mATX Airflow Black ARGB",
+    "brand": "NZXT",
+    "kategori": "casing",
+    "harga": 670000,
+    "stok": 0,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 337,
+      "max_cooler_height_mm": 161,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0009",
+    "nama": "Lian Li Lancool 216 Mid Tower White ARGB",
+    "brand": "Lian Li",
+    "kategori": "casing",
+    "harga": 610000,
+    "stok": 7,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 343,
+      "max_cooler_height_mm": 170,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0010",
+    "nama": "Lian Li Air 100 Mid Tower Pro White ARGB",
+    "brand": "Lian Li",
+    "kategori": "casing",
+    "harga": 1900000,
+    "stok": 29,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 401,
+      "max_cooler_height_mm": 167,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0011",
+    "nama": "Montech H7 Flow Dual Chamber Black",
+    "brand": "Montech",
+    "kategori": "casing",
+    "harga": 2520000,
+    "stok": 30,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 390,
+      "max_cooler_height_mm": 170,
+      "fans_included": 5,
+      "psu_shroud": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "CAS-0012",
+    "nama": "NZXT Meshify C SFF ITX White",
+    "brand": "NZXT",
+    "kategori": "casing",
+    "harga": 1030000,
+    "stok": 8,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ITX"
+      ],
+      "max_gpu_length_mm": 263,
+      "max_cooler_height_mm": 145,
+      "fans_included": 2,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0013",
+    "nama": "DeepCool H5 Flow Mini Tower Black ARGB",
+    "brand": "DeepCool",
+    "kategori": "casing",
+    "harga": 370000,
+    "stok": 6,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 293,
+      "max_cooler_height_mm": 159,
+      "fans_included": 0,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0014",
+    "nama": "Tecware H5 Flow mATX Airflow Black ARGB",
+    "brand": "Tecware",
+    "kategori": "casing",
+    "harga": 760000,
+    "stok": 28,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 349,
+      "max_cooler_height_mm": 168,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0015",
+    "nama": "Fractal Design Air 903 Mid Tower Black",
+    "brand": "Fractal Design",
+    "kategori": "casing",
+    "harga": 1000000,
+    "stok": 26,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 342,
+      "max_cooler_height_mm": 166,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0016",
+    "nama": "Lian Li H7 Flow Mid Tower Pro Black ARGB",
+    "brand": "Lian Li",
+    "kategori": "casing",
+    "harga": 1370000,
+    "stok": 20,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 409,
+      "max_cooler_height_mm": 165,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0017",
+    "nama": "Fractal Design 4000D Airflow Dual Chamber Black",
+    "brand": "Fractal Design",
+    "kategori": "casing",
+    "harga": 2690000,
+    "stok": 5,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 440,
+      "max_cooler_height_mm": 177,
+      "fans_included": 6,
+      "psu_shroud": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "CAS-0018",
+    "nama": "Corsair Air 903 SFF ITX Black ARGB",
+    "brand": "Corsair",
+    "kategori": "casing",
+    "harga": 1560000,
+    "stok": 25,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ITX"
+      ],
+      "max_gpu_length_mm": 290,
+      "max_cooler_height_mm": 139,
+      "fans_included": 2,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0019",
+    "nama": "Tecware Meshify C Mini Tower Black ARGB",
+    "brand": "Tecware",
+    "kategori": "casing",
+    "harga": 400000,
+    "stok": 6,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 261,
+      "max_cooler_height_mm": 159,
+      "fans_included": 0,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0020",
+    "nama": "Montech Lancool 216 mATX Airflow Black ARGB",
+    "brand": "Montech",
+    "kategori": "casing",
+    "harga": 920000,
+    "stok": 20,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 350,
+      "max_cooler_height_mm": 166,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0021",
+    "nama": "Corsair Meshify C Mid Tower Black ARGB",
+    "brand": "Corsair",
+    "kategori": "casing",
+    "harga": 720000,
+    "stok": 34,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 333,
+      "max_cooler_height_mm": 162,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0022",
+    "nama": "Cooler Master Meshify C Mid Tower Pro Black",
+    "brand": "Cooler Master",
+    "kategori": "casing",
+    "harga": 1440000,
+    "stok": 17,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 363,
+      "max_cooler_height_mm": 172,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CAS-0023",
+    "nama": "Corsair Air 903 Dual Chamber Black",
+    "brand": "Corsair",
+    "kategori": "casing",
+    "harga": 2220000,
+    "stok": 13,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 397,
+      "max_cooler_height_mm": 170,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "CAS-0024",
+    "nama": "Montech H5 Flow SFF ITX White",
+    "brand": "Montech",
+    "kategori": "casing",
+    "harga": 1550000,
+    "stok": 18,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ITX"
+      ],
+      "max_gpu_length_mm": 271,
+      "max_cooler_height_mm": 146,
+      "fans_included": 1,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CAS-0025",
+    "nama": "DeepCool Air 903 Mini Tower Black",
+    "brand": "DeepCool",
+    "kategori": "casing",
+    "harga": 300000,
+    "stok": 35,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 264,
+      "max_cooler_height_mm": 154,
+      "fans_included": 2,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0026",
+    "nama": "Tecware Air 903 mATX Airflow White",
+    "brand": "Tecware",
+    "kategori": "casing",
+    "harga": 480000,
+    "stok": 12,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 333,
+      "max_cooler_height_mm": 160,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0027",
+    "nama": "NZXT Forge M Mid Tower Black",
+    "brand": "NZXT",
+    "kategori": "casing",
+    "harga": 690000,
+    "stok": 4,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 320,
+      "max_cooler_height_mm": 163,
+      "fans_included": 2,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0028",
+    "nama": "Cube Gaming O11 Dynamic Mid Tower Pro Black ARGB",
+    "brand": "Cube Gaming",
+    "kategori": "casing",
+    "harga": 1300000,
+    "stok": 4,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 395,
+      "max_cooler_height_mm": 178,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0029",
+    "nama": "Cooler Master H7 Flow Dual Chamber White ARGB",
+    "brand": "Cooler Master",
+    "kategori": "casing",
+    "harga": 2180000,
+    "stok": 25,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 397,
+      "max_cooler_height_mm": 171,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0030",
+    "nama": "Fractal Design 4000D Airflow SFF ITX White",
+    "brand": "Fractal Design",
+    "kategori": "casing",
+    "harga": 1030000,
+    "stok": 20,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ITX"
+      ],
+      "max_gpu_length_mm": 289,
+      "max_cooler_height_mm": 145,
+      "fans_included": 1,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0031",
+    "nama": "Paradox Gaming CH370 Mini Tower Black ARGB",
+    "brand": "Paradox Gaming",
+    "kategori": "casing",
+    "harga": 290000,
+    "stok": 17,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 289,
+      "max_cooler_height_mm": 155,
+      "fans_included": 2,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0032",
+    "nama": "Cube Gaming H7 Flow mATX Airflow Black",
+    "brand": "Cube Gaming",
+    "kategori": "casing",
+    "harga": 530000,
+    "stok": 3,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 324,
+      "max_cooler_height_mm": 166,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0033",
+    "nama": "Montech O11 Dynamic Mid Tower White ARGB",
+    "brand": "Montech",
+    "kategori": "casing",
+    "harga": 1060000,
+    "stok": 8,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 333,
+      "max_cooler_height_mm": 168,
+      "fans_included": 2,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0034",
+    "nama": "Corsair CH370 Mid Tower Pro Black",
+    "brand": "Corsair",
+    "kategori": "casing",
+    "harga": 1880000,
+    "stok": 16,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 393,
+      "max_cooler_height_mm": 178,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CAS-0035",
+    "nama": "Cube Gaming Air 903 Dual Chamber Black",
+    "brand": "Cube Gaming",
+    "kategori": "casing",
+    "harga": 2570000,
+    "stok": 5,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 417,
+      "max_cooler_height_mm": 174,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "CAS-0036",
+    "nama": "DeepCool Lancool 216 SFF ITX White",
+    "brand": "DeepCool",
+    "kategori": "casing",
+    "harga": 1760000,
+    "stok": 22,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ITX"
+      ],
+      "max_gpu_length_mm": 307,
+      "max_cooler_height_mm": 143,
+      "fans_included": 1,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CAS-0037",
+    "nama": "NZXT H7 Flow Mini Tower Black ARGB",
+    "brand": "NZXT",
+    "kategori": "casing",
+    "harga": 260000,
+    "stok": 31,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 280,
+      "max_cooler_height_mm": 156,
+      "fans_included": 0,
+      "psu_shroud": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0038",
+    "nama": "Paradox Gaming O11 Dynamic mATX Airflow Black",
+    "brand": "Paradox Gaming",
+    "kategori": "casing",
+    "harga": 680000,
+    "stok": 9,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 315,
+      "max_cooler_height_mm": 160,
+      "fans_included": 4,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "CAS-0039",
+    "nama": "DeepCool Forge M Mid Tower White ARGB",
+    "brand": "DeepCool",
+    "kategori": "casing",
+    "harga": 640000,
+    "stok": 24,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 345,
+      "max_cooler_height_mm": 168,
+      "fans_included": 2,
+      "psu_shroud": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "CAS-0040",
+    "nama": "DeepCool Lancool 216 Mid Tower Pro Black",
+    "brand": "DeepCool",
+    "kategori": "casing",
+    "harga": 1130000,
+    "stok": 30,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "form_factor_support": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "max_gpu_length_mm": 395,
+      "max_cooler_height_mm": 172,
+      "fans_included": 3,
+      "psu_shroud": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  }
+]

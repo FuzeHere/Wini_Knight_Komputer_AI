@@ -1,0 +1,1436 @@
+[
+  {
+    "part_id": "RAM-0001",
+    "nama": "TeamGroup T-Force Vulcan 8GB (1x8) DDR4-3200",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 400000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 3200,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0002",
+    "nama": "Corsair Vengeance RGB 16GB (2x8) DDR4-3200",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 950000,
+    "stok": 23,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0003",
+    "nama": "Corsair Vengeance RGB 32GB (2x16) DDR4-3600",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 1640000,
+    "stok": 20,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3600,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0004",
+    "nama": "Kingston Fury Renegade RGB 16GB (2x8) DDR5-4800",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 1170000,
+    "stok": 24,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 4800,
+      "rgb": true,
+      "timing": "CL36"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0005",
+    "nama": "Kingston Fury Beast RGB 32GB (2x16) DDR5-6000",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 1890000,
+    "stok": 3,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 6000,
+      "rgb": true,
+      "timing": "CL36"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0006",
+    "nama": "Crucial Pro RGB 64GB (2x32) DDR5-5600",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 2480000,
+    "stok": 24,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 5600,
+      "rgb": true,
+      "timing": "CL30"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0007",
+    "nama": "G.Skill Aegis RGB 8GB (1x8) DDR4-3200",
+    "brand": "G.Skill",
+    "kategori": "ram",
+    "harga": 470000,
+    "stok": 0,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0008",
+    "nama": "ADATA Premier 16GB (2x8) DDR4-3600",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 590000,
+    "stok": 22,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0009",
+    "nama": "ADATA Premier RGB 32GB (2x16) DDR4-3200",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 1460000,
+    "stok": 19,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0010",
+    "nama": "Crucial Pro 16GB (2x8) DDR5-5200",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 960000,
+    "stok": 24,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5200,
+      "rgb": false,
+      "timing": "CL40"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0011",
+    "nama": "Corsair Vengeance RGB 32GB (2x16) DDR5-6400",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 2110000,
+    "stok": 0,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 6400,
+      "rgb": true,
+      "timing": "CL36"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0012",
+    "nama": "ADATA Premier RGB 64GB (2x32) DDR5-5600",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 2260000,
+    "stok": 18,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 5600,
+      "rgb": true,
+      "timing": "CL30"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0013",
+    "nama": "Kingston Fury Beast 8GB (1x8) DDR4-2666",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 330000,
+    "stok": 16,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 2666,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0014",
+    "nama": "ADATA XPG Lancer RGB 16GB (2x8) DDR4-3600",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 770000,
+    "stok": 29,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0015",
+    "nama": "TeamGroup T-Create 32GB (2x16) DDR4-3600",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 1450000,
+    "stok": 9,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0016",
+    "nama": "Corsair Vengeance RGB 16GB (2x8) DDR5-4800",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 1350000,
+    "stok": 7,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 4800,
+      "rgb": true,
+      "timing": "CL40"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0017",
+    "nama": "Klevv Bolt X 32GB (2x16) DDR5-5600",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 1900000,
+    "stok": 21,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 5600,
+      "rgb": false,
+      "timing": "CL32"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0018",
+    "nama": "Kingston Fury Beast RGB 64GB (2x32) DDR5-6000",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 2430000,
+    "stok": 14,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 6000,
+      "rgb": true,
+      "timing": "CL30"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0019",
+    "nama": "Kingston Fury Beast RGB 8GB (1x8) DDR4-2666",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 410000,
+    "stok": 6,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 2666,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0020",
+    "nama": "Klevv Cras XR RGB 16GB (2x8) DDR4-3600",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 890000,
+    "stok": 22,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0021",
+    "nama": "Kingston Fury Beast 32GB (2x16) DDR4-3600",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 1390000,
+    "stok": 5,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL16"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0022",
+    "nama": "ADATA Premier 16GB (2x8) DDR5-5200",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 880000,
+    "stok": 6,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5200,
+      "rgb": false,
+      "timing": "CL40"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0023",
+    "nama": "Klevv Bolt X 32GB (2x16) DDR5-6400",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 2310000,
+    "stok": 4,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 6400,
+      "rgb": false,
+      "timing": "CL32"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0024",
+    "nama": "Klevv Bolt X 64GB (2x32) DDR5-6000",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 2480000,
+    "stok": 23,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 6000,
+      "rgb": false,
+      "timing": "CL36"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0025",
+    "nama": "Corsair Dominator RGB 8GB (1x8) DDR4-2666",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 450000,
+    "stok": 35,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 2666,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0026",
+    "nama": "G.Skill Ripjaws 16GB (2x8) DDR4-3600",
+    "brand": "G.Skill",
+    "kategori": "ram",
+    "harga": 850000,
+    "stok": 5,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0027",
+    "nama": "Crucial Pro RGB 32GB (2x16) DDR4-3200",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 1500000,
+    "stok": 11,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0028",
+    "nama": "Corsair Dominator 16GB (2x8) DDR5-5600",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 1010000,
+    "stok": 27,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5600,
+      "rgb": false,
+      "timing": "CL36"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0029",
+    "nama": "ADATA XPG Lancer RGB 32GB (2x16) DDR5-5200",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 2010000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 5200,
+      "rgb": true,
+      "timing": "CL32"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0030",
+    "nama": "Crucial Basics RGB 64GB (2x32) DDR5-6000",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 2300000,
+    "stok": 23,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 6000,
+      "rgb": true,
+      "timing": "CL36"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0031",
+    "nama": "G.Skill Aegis RGB 8GB (1x8) DDR4-2666",
+    "brand": "G.Skill",
+    "kategori": "ram",
+    "harga": 510000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 2666,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0032",
+    "nama": "Crucial Pro RGB 16GB (2x8) DDR4-3200",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 680000,
+    "stok": 12,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0033",
+    "nama": "TeamGroup T-Create 32GB (2x16) DDR4-3600 CL18 Ed.2",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 1120000,
+    "stok": 20,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0034",
+    "nama": "Klevv Cras XR RGB 16GB (2x8) DDR5-4800",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 1080000,
+    "stok": 32,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 4800,
+      "rgb": true,
+      "timing": "CL36"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0035",
+    "nama": "Kingston Fury Renegade 32GB (2x16) DDR5-6400",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 1880000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 6400,
+      "rgb": false,
+      "timing": "CL32"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0036",
+    "nama": "Klevv Bolt X 64GB (2x32) DDR5-6000 CL30 Ed.2",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 2450000,
+    "stok": 8,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 6000,
+      "rgb": false,
+      "timing": "CL30"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0037",
+    "nama": "Klevv Bolt X 8GB (1x8) DDR4-3200",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 340000,
+    "stok": 11,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 3200,
+      "rgb": false,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0038",
+    "nama": "Corsair Vengeance LPX 16GB (2x8) DDR4-3600",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 700000,
+    "stok": 25,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0039",
+    "nama": "TeamGroup T-Create RGB 32GB (2x16) DDR4-3600",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 1680000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3600,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0040",
+    "nama": "G.Skill Aegis 16GB (2x8) DDR5-5200",
+    "brand": "G.Skill",
+    "kategori": "ram",
+    "harga": 920000,
+    "stok": 30,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5200,
+      "rgb": false,
+      "timing": "CL40"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0041",
+    "nama": "Corsair Vengeance LPX RGB 32GB (2x16) DDR5-5200",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 1620000,
+    "stok": 35,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 5200,
+      "rgb": true,
+      "timing": "CL32"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0042",
+    "nama": "Corsair Vengeance RGB 64GB (2x32) DDR5-5600",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 2230000,
+    "stok": 31,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 5600,
+      "rgb": true,
+      "timing": "CL36"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0043",
+    "nama": "Corsair Vengeance RGB 8GB (1x8) DDR4-2666",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 490000,
+    "stok": 2,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 2666,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0044",
+    "nama": "Kingston Fury Beast 16GB (2x8) DDR4-3600",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 560000,
+    "stok": 6,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0045",
+    "nama": "ADATA XPG Lancer RGB 32GB (2x16) DDR4-3200",
+    "brand": "ADATA",
+    "kategori": "ram",
+    "harga": 1640000,
+    "stok": 0,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0046",
+    "nama": "Kingston Fury Renegade 16GB (2x8) DDR5-5600",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 880000,
+    "stok": 8,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5600,
+      "rgb": false,
+      "timing": "CL36"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0047",
+    "nama": "Crucial Pro 32GB (2x16) DDR5-5600",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 1720000,
+    "stok": 31,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 5600,
+      "rgb": false,
+      "timing": "CL30"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0048",
+    "nama": "TeamGroup T-Force Delta RGB 64GB (2x32) DDR5-5600",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 2210000,
+    "stok": 31,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 5600,
+      "rgb": true,
+      "timing": "CL30"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0049",
+    "nama": "Kingston Fury Beast 8GB (1x8) DDR4-2666 CL16 Ed.2",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 350000,
+    "stok": 27,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 2666,
+      "rgb": false,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0050",
+    "nama": "TeamGroup T-Force Vulcan RGB 16GB (2x8) DDR4-3200",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 970000,
+    "stok": 0,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL16"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0051",
+    "nama": "Kingston Fury Renegade 32GB (2x16) DDR4-3200",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 1230000,
+    "stok": 26,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3200,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0052",
+    "nama": "G.Skill Ripjaws 16GB (2x8) DDR5-5600",
+    "brand": "G.Skill",
+    "kategori": "ram",
+    "harga": 1250000,
+    "stok": 7,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5600,
+      "rgb": false,
+      "timing": "CL40"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0053",
+    "nama": "TeamGroup T-Create 32GB (2x16) DDR5-6400",
+    "brand": "TeamGroup",
+    "kategori": "ram",
+    "harga": 1570000,
+    "stok": 8,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 6400,
+      "rgb": false,
+      "timing": "CL36"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0054",
+    "nama": "Kingston Fury Renegade 64GB (2x32) DDR5-6000",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 2270000,
+    "stok": 24,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 6000,
+      "rgb": false,
+      "timing": "CL36"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "RAM-0055",
+    "nama": "Corsair Dominator RGB 8GB (1x8) DDR4-3200",
+    "brand": "Corsair",
+    "kategori": "ram",
+    "harga": 530000,
+    "stok": 6,
+    "garansi_bulan": 120,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 8,
+      "kit": "1x8",
+      "speed_mhz": 3200,
+      "rgb": true,
+      "timing": "CL18"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "RAM-0056",
+    "nama": "Crucial Pro 16GB (2x8) DDR4-3600",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 580000,
+    "stok": 30,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 3600,
+      "rgb": false,
+      "timing": "CL16"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "RAM-0057",
+    "nama": "G.Skill Aegis 32GB (2x16) DDR4-3200",
+    "brand": "G.Skill",
+    "kategori": "ram",
+    "harga": 1610000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR4",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 3200,
+      "rgb": false,
+      "timing": "CL18"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0058",
+    "nama": "Crucial Pro 16GB (2x8) DDR5-5200 CL40 Ed.2",
+    "brand": "Crucial",
+    "kategori": "ram",
+    "harga": 890000,
+    "stok": 25,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 16,
+      "kit": "2x8",
+      "speed_mhz": 5200,
+      "rgb": false,
+      "timing": "CL40"
+    },
+    "tags": [
+      "budget",
+      "office",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "RAM-0059",
+    "nama": "Kingston Fury Renegade RGB 32GB (2x16) DDR5-5600",
+    "brand": "Kingston",
+    "kategori": "ram",
+    "harga": 1660000,
+    "stok": 9,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 32,
+      "kit": "2x16",
+      "speed_mhz": 5600,
+      "rgb": true,
+      "timing": "CL30"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "ddr5",
+      "rgb",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "RAM-0060",
+    "nama": "Klevv Cras XR RGB 64GB (2x32) DDR5-6000",
+    "brand": "Klevv",
+    "kategori": "ram",
+    "harga": 2500000,
+    "stok": 33,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "ddr_type": "DDR5",
+      "capacity_gb": 64,
+      "kit": "2x32",
+      "speed_mhz": 6000,
+      "rgb": true,
+      "timing": "CL30"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "ddr5",
+      "rgb",
+      "programming"
+    ]
+  }
+]

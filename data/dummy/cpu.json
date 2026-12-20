@@ -1,0 +1,1504 @@
+[
+  {
+    "part_id": "CPU-0001",
+    "nama": "AMD Ryzen 3 5700X3D (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 1220000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.8,
+      "boost_clock_ghz": 4.8,
+      "tdp_watt": 45,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0002",
+    "nama": "AMD Ryzen 5 3100 (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 2360000,
+    "stok": 28,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 4.2,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0003",
+    "nama": "AMD Ryzen 7 5600G (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 4080000,
+    "stok": 11,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.9,
+      "boost_clock_ghz": 4.7,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0004",
+    "nama": "AMD Ryzen 9 5900X (MPK)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 6920000,
+    "stok": 9,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 12,
+      "threads": 24,
+      "base_clock_ghz": 2.7,
+      "boost_clock_ghz": 3.6,
+      "tdp_watt": 105,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0005",
+    "nama": "AMD Ryzen 5 7600X (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 3700000,
+    "stok": 0,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.9,
+      "boost_clock_ghz": 5.3,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am5"
+    ]
+  },
+  {
+    "part_id": "CPU-0006",
+    "nama": "AMD Ryzen 7 7950X3D (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 5510000,
+    "stok": 15,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 5.2,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0007",
+    "nama": "AMD Ryzen 9 7600X (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 8470000,
+    "stok": 16,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "base_clock_ghz": 2.8,
+      "boost_clock_ghz": 4.3,
+      "tdp_watt": 120,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0008",
+    "nama": "Intel Core i3 10100 (Tray)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1600000,
+    "stok": 22,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.9,
+      "boost_clock_ghz": 5.1,
+      "tdp_watt": 60,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0009",
+    "nama": "Intel Core i5 11700K (Pro)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1870000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 5.4,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0010",
+    "nama": "Intel Core i7 11700 (Pro)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 2980000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 4.7,
+      "tdp_watt": 125,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0011",
+    "nama": "Intel Core i3 14900K (Box)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1960000,
+    "stok": 0,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.1,
+      "boost_clock_ghz": 4.9,
+      "tdp_watt": 60,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700"
+    ]
+  },
+  {
+    "part_id": "CPU-0012",
+    "nama": "Intel Core i5 14600K (MPK)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 5050000,
+    "stok": 18,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 14,
+      "threads": 28,
+      "base_clock_ghz": 3.1,
+      "boost_clock_ghz": 4.2,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0013",
+    "nama": "Intel Core i7 14400F (Box)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 5270000,
+    "stok": 35,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_clock_ghz": 3.0,
+      "boost_clock_ghz": 4.4,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0014",
+    "nama": "Intel Core i9 14900K (MPK)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 8540000,
+    "stok": 7,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_clock_ghz": 2.5,
+      "boost_clock_ghz": 4.2,
+      "tdp_watt": 150,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0015",
+    "nama": "AMD Ryzen 3 5800X (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 1080000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 4.2,
+      "boost_clock_ghz": 5.5,
+      "tdp_watt": 45,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0016",
+    "nama": "AMD Ryzen 5 4500 (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 2050000,
+    "stok": 16,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.7,
+      "boost_clock_ghz": 4.9,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0017",
+    "nama": "AMD Ryzen 7 5500 (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 4570000,
+    "stok": 6,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 4.3,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0018",
+    "nama": "AMD Ryzen 9 4600G (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 5230000,
+    "stok": 28,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 12,
+      "threads": 24,
+      "base_clock_ghz": 3.4,
+      "boost_clock_ghz": 4.9,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0019",
+    "nama": "AMD Ryzen 5 7700 (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 4170000,
+    "stok": 27,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.1,
+      "boost_clock_ghz": 4.3,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5"
+    ]
+  },
+  {
+    "part_id": "CPU-0020",
+    "nama": "AMD Ryzen 7 7700 (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 5870000,
+    "stok": 6,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 2.8,
+      "boost_clock_ghz": 4.0,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0021",
+    "nama": "AMD Ryzen 9 7700 (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 11190000,
+    "stok": 33,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "base_clock_ghz": 4.2,
+      "boost_clock_ghz": 5.8,
+      "tdp_watt": 120,
+      "igpu": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0022",
+    "nama": "Intel Core i3 10400 (Pro)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1480000,
+    "stok": 29,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 2.8,
+      "boost_clock_ghz": 3.6,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0023",
+    "nama": "Intel Core i5 10105F (Tray)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 2520000,
+    "stok": 32,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 3.8,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0024",
+    "nama": "Intel Core i7 10100 (Special Edition)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 3300000,
+    "stok": 17,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.9,
+      "boost_clock_ghz": 4.8,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0025",
+    "nama": "Intel Core i3 14900K (Box Rev.2)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1300000,
+    "stok": 17,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 5.0,
+      "tdp_watt": 60,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700"
+    ]
+  },
+  {
+    "part_id": "CPU-0026",
+    "nama": "Intel Core i5 13600K (Tray)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 3990000,
+    "stok": 8,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 14,
+      "threads": 28,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.9,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0027",
+    "nama": "Intel Core i7 14600K (Tray)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 5950000,
+    "stok": 21,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_clock_ghz": 3.0,
+      "boost_clock_ghz": 4.7,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0028",
+    "nama": "Intel Core i9 14600K (MPK)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 7960000,
+    "stok": 19,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 24,
+      "threads": 32,
+      "base_clock_ghz": 2.7,
+      "boost_clock_ghz": 4.4,
+      "tdp_watt": 150,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0029",
+    "nama": "AMD Ryzen 3 5700X (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 930000,
+    "stok": 5,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 2.8,
+      "boost_clock_ghz": 4.2,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0030",
+    "nama": "AMD Ryzen 5 5700X3D (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 1660000,
+    "stok": 29,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 2.6,
+      "boost_clock_ghz": 3.7,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0031",
+    "nama": "AMD Ryzen 7 3200G (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 3430000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.4,
+      "boost_clock_ghz": 5.0,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0032",
+    "nama": "AMD Ryzen 9 5900X (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 6180000,
+    "stok": 11,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 14,
+      "threads": 28,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 3.9,
+      "tdp_watt": 105,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0033",
+    "nama": "AMD Ryzen 5 7800X3D (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 3200000,
+    "stok": 17,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 2.5,
+      "boost_clock_ghz": 4.0,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am5"
+    ]
+  },
+  {
+    "part_id": "CPU-0034",
+    "nama": "AMD Ryzen 7 7800X3D (Box)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 7510000,
+    "stok": 16,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 5.7,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0035",
+    "nama": "AMD Ryzen 9 7500F (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 8850000,
+    "stok": 23,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 14,
+      "threads": 28,
+      "base_clock_ghz": 3.1,
+      "boost_clock_ghz": 4.8,
+      "tdp_watt": 170,
+      "igpu": false
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0036",
+    "nama": "Intel Core i3 10100F (MPK)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 940000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 5.3,
+      "tdp_watt": 60,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0037",
+    "nama": "Intel Core i5 11700 (Special Edition)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 2120000,
+    "stok": 14,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.2,
+      "boost_clock_ghz": 4.6,
+      "tdp_watt": 125,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0038",
+    "nama": "Intel Core i7 10700F (Box)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 4120000,
+    "stok": 21,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 5.1,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1200",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0039",
+    "nama": "Intel Core i3 13400F (Pro)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1780000,
+    "stok": 21,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.4,
+      "boost_clock_ghz": 4.4,
+      "tdp_watt": 60,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700"
+    ]
+  },
+  {
+    "part_id": "CPU-0040",
+    "nama": "Intel Core i5 14600K (Box)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 3410000,
+    "stok": 32,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 20,
+      "base_clock_ghz": 3.0,
+      "boost_clock_ghz": 4.2,
+      "tdp_watt": 125,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0041",
+    "nama": "Intel Core i7 12400 (MPK)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 7130000,
+    "stok": 16,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 5.0,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0042",
+    "nama": "Intel Core i9 12600K (Box)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 11310000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 16,
+      "threads": 32,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 4.2,
+      "tdp_watt": 125,
+      "igpu": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0043",
+    "nama": "AMD Ryzen 3 5600 (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 900000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.4,
+      "tdp_watt": 45,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0044",
+    "nama": "AMD Ryzen 5 3100 (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 2280000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 4.1,
+      "boost_clock_ghz": 5.0,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0045",
+    "nama": "AMD Ryzen 7 5700X (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 3540000,
+    "stok": 17,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.9,
+      "boost_clock_ghz": 5.2,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0046",
+    "nama": "AMD Ryzen 9 5900X (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 5200000,
+    "stok": 7,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 14,
+      "threads": 28,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.7,
+      "tdp_watt": 105,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0047",
+    "nama": "AMD Ryzen 5 7700X (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 3060000,
+    "stok": 5,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.7,
+      "boost_clock_ghz": 5.2,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am5"
+    ]
+  },
+  {
+    "part_id": "CPU-0048",
+    "nama": "AMD Ryzen 7 9600X (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 7590000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 5.6,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0049",
+    "nama": "AMD Ryzen 9 7900X (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 10390000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 12,
+      "threads": 24,
+      "base_clock_ghz": 3.0,
+      "boost_clock_ghz": 4.3,
+      "tdp_watt": 170,
+      "igpu": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0050",
+    "nama": "Intel Core i3 10105F (Special Edition)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 920000,
+    "stok": 31,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 5.4,
+      "tdp_watt": 60,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0051",
+    "nama": "Intel Core i5 10100 (MPK)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 2040000,
+    "stok": 28,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.1,
+      "boost_clock_ghz": 4.4,
+      "tdp_watt": 125,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200"
+    ]
+  },
+  {
+    "part_id": "CPU-0052",
+    "nama": "Intel Core i7 10100F (Pro)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 3280000,
+    "stok": 4,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 3.8,
+      "boost_clock_ghz": 4.7,
+      "tdp_watt": 125,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0053",
+    "nama": "Intel Core i3 12900K (Tray)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 1660000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.6,
+      "tdp_watt": 60,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700"
+    ]
+  },
+  {
+    "part_id": "CPU-0054",
+    "nama": "Intel Core i5 12700 (Special Edition)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 2350000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 14,
+      "threads": 28,
+      "base_clock_ghz": 4.1,
+      "boost_clock_ghz": 5.6,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "editing",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0055",
+    "nama": "Intel Core i7 14700K (Pro)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 7190000,
+    "stok": 9,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 16,
+      "threads": 32,
+      "base_clock_ghz": 4.1,
+      "boost_clock_ghz": 5.1,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0056",
+    "nama": "Intel Core i9 13500 (Special Edition)",
+    "brand": "Intel",
+    "kategori": "cpu",
+    "harga": 9310000,
+    "stok": 29,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.5,
+      "tdp_watt": 150,
+      "igpu": true
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "CPU-0057",
+    "nama": "AMD Ryzen 3 5700X3D (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 1390000,
+    "stok": 31,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 4,
+      "threads": 8,
+      "base_clock_ghz": 3.2,
+      "boost_clock_ghz": 4.7,
+      "tdp_watt": 65,
+      "igpu": false
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0058",
+    "nama": "AMD Ryzen 5 5950X (Special Edition)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 1950000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.0,
+      "boost_clock_ghz": 4.0,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4"
+    ]
+  },
+  {
+    "part_id": "CPU-0059",
+    "nama": "AMD Ryzen 7 3100 (Pro)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 4510000,
+    "stok": 19,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 2.8,
+      "boost_clock_ghz": 3.8,
+      "tdp_watt": 105,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0060",
+    "nama": "AMD Ryzen 9 5600X (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 6440000,
+    "stok": 3,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM4",
+      "cores": 12,
+      "threads": 24,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 4.1,
+      "tdp_watt": 105,
+      "igpu": false
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "CPU-0061",
+    "nama": "AMD Ryzen 5 7950X3D (Tray)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 3400000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_clock_ghz": 3.7,
+      "boost_clock_ghz": 4.8,
+      "tdp_watt": 105,
+      "igpu": true
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am5"
+    ]
+  },
+  {
+    "part_id": "CPU-0062",
+    "nama": "AMD Ryzen 7 9700X (MPK)",
+    "brand": "AMD",
+    "kategori": "cpu",
+    "harga": 6870000,
+    "stok": 13,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 3.8,
+      "tdp_watt": 65,
+      "igpu": true
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "editing"
+    ]
+  }
+]

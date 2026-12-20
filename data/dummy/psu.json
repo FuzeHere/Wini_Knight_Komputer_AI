@@ -1,0 +1,795 @@
+[
+  {
+    "part_id": "PSU-0001",
+    "nama": "MSI PK-D 450W 80+ White (Non Modular)",
+    "brand": "MSI",
+    "kategori": "psu",
+    "harga": 350000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 450,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0002",
+    "nama": "Aerocool RMx 500W 80+ White (Non Modular)",
+    "brand": "Aerocool",
+    "kategori": "psu",
+    "harga": 560000,
+    "stok": 19,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 500,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0003",
+    "nama": "FSP Pure Power 550W 80+ Bronze (Non Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 620000,
+    "stok": 19,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 550,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0004",
+    "nama": "FSP Pure Power 650W 80+ Bronze (Non Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 920000,
+    "stok": 17,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0005",
+    "nama": "be quiet! Pure Power 650W 80+ Bronze (Semi Modular)",
+    "brand": "be quiet!",
+    "kategori": "psu",
+    "harga": 880000,
+    "stok": 27,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "semi",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0006",
+    "nama": "DeepCool MAG A-BN 650W 80+ Gold (Full Modular)",
+    "brand": "DeepCool",
+    "kategori": "psu",
+    "harga": 1330000,
+    "stok": 10,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0007",
+    "nama": "MSI Focus GX 750W 80+ Bronze (Semi Modular)",
+    "brand": "MSI",
+    "kategori": "psu",
+    "harga": 1110000,
+    "stok": 27,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Bronze",
+      "modular": "semi",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0008",
+    "nama": "FSP Pure Power 750W 80+ Gold (Full Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 1830000,
+    "stok": 22,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0009",
+    "nama": "FSP PK-D 850W 80+ Gold (Full Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 1870000,
+    "stok": 14,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 850,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0010",
+    "nama": "Aerocool MWE V2 1000W 80+ Gold (Full Modular)",
+    "brand": "Aerocool",
+    "kategori": "psu",
+    "harga": 2480000,
+    "stok": 15,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 1000,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0011",
+    "nama": "FSP CV 650W 80+ Gold (Full Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 1860000,
+    "stok": 28,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0012",
+    "nama": "Seasonic Hydro G 750W 80+ Gold (Full Modular)",
+    "brand": "Seasonic",
+    "kategori": "psu",
+    "harga": 1900000,
+    "stok": 29,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0013",
+    "nama": "Cooler Master Pure Power 450W 80+ White (Non Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 550000,
+    "stok": 27,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 450,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0014",
+    "nama": "Aerocool MWE V2 500W 80+ White (Non Modular)",
+    "brand": "Aerocool",
+    "kategori": "psu",
+    "harga": 580000,
+    "stok": 7,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "watt": 500,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0015",
+    "nama": "be quiet! MAG A-BN 550W 80+ Bronze (Non Modular)",
+    "brand": "be quiet!",
+    "kategori": "psu",
+    "harga": 620000,
+    "stok": 27,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 550,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0016",
+    "nama": "DeepCool CV 650W 80+ Bronze (Non Modular)",
+    "brand": "DeepCool",
+    "kategori": "psu",
+    "harga": 700000,
+    "stok": 34,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0017",
+    "nama": "Super Flower MAG A-BN 650W 80+ Bronze (Semi Modular)",
+    "brand": "Super Flower",
+    "kategori": "psu",
+    "harga": 970000,
+    "stok": 34,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "semi",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0018",
+    "nama": "MSI MWE V2 650W 80+ Gold (Full Modular)",
+    "brand": "MSI",
+    "kategori": "psu",
+    "harga": 1340000,
+    "stok": 7,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0019",
+    "nama": "Seasonic MAG A-BN 750W 80+ Bronze (Semi Modular)",
+    "brand": "Seasonic",
+    "kategori": "psu",
+    "harga": 1050000,
+    "stok": 15,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Bronze",
+      "modular": "semi",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0020",
+    "nama": "MSI Pure Power 750W 80+ Gold (Full Modular)",
+    "brand": "MSI",
+    "kategori": "psu",
+    "harga": 1400000,
+    "stok": 30,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0021",
+    "nama": "Cooler Master Hydro G 850W 80+ Gold (Full Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 1680000,
+    "stok": 3,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 850,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0022",
+    "nama": "Cooler Master RMx 1000W 80+ Gold (Full Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 2470000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 1000,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0023",
+    "nama": "Aerocool RMx 650W 80+ Gold (Full Modular)",
+    "brand": "Aerocool",
+    "kategori": "psu",
+    "harga": 1620000,
+    "stok": 31,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0024",
+    "nama": "DeepCool RMx 750W 80+ Gold (Full Modular)",
+    "brand": "DeepCool",
+    "kategori": "psu",
+    "harga": 1860000,
+    "stok": 27,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0025",
+    "nama": "be quiet! Pure Power 450W 80+ White (Non Modular)",
+    "brand": "be quiet!",
+    "kategori": "psu",
+    "harga": 470000,
+    "stok": 15,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 450,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0026",
+    "nama": "FSP CV 500W 80+ White (Non Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 540000,
+    "stok": 13,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 500,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0027",
+    "nama": "MSI Focus GX 550W 80+ Bronze (Non Modular)",
+    "brand": "MSI",
+    "kategori": "psu",
+    "harga": 690000,
+    "stok": 33,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 550,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0028",
+    "nama": "DeepCool PK-D 650W 80+ Bronze (Non Modular)",
+    "brand": "DeepCool",
+    "kategori": "psu",
+    "harga": 860000,
+    "stok": 31,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0029",
+    "nama": "FSP CV 650W 80+ Bronze (Semi Modular)",
+    "brand": "FSP",
+    "kategori": "psu",
+    "harga": 1050000,
+    "stok": 17,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "semi",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0030",
+    "nama": "Cooler Master RMx 650W 80+ Gold (Full Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 1300000,
+    "stok": 26,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0031",
+    "nama": "Seasonic PK-D 750W 80+ Bronze (Semi Modular)",
+    "brand": "Seasonic",
+    "kategori": "psu",
+    "harga": 1090000,
+    "stok": 13,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Bronze",
+      "modular": "semi",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0032",
+    "nama": "Super Flower Hydro G 750W 80+ Gold (Full Modular)",
+    "brand": "Super Flower",
+    "kategori": "psu",
+    "harga": 1420000,
+    "stok": 30,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "PSU-0033",
+    "nama": "MSI MWE V2 850W 80+ Gold (Full Modular)",
+    "brand": "MSI",
+    "kategori": "psu",
+    "harga": 1940000,
+    "stok": 26,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 850,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0034",
+    "nama": "DeepCool Pure Power 1000W 80+ Gold (Full Modular)",
+    "brand": "DeepCool",
+    "kategori": "psu",
+    "harga": 2240000,
+    "stok": 33,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "watt": 1000,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0035",
+    "nama": "Cooler Master MWE V2 650W 80+ Gold (Full Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 1850000,
+    "stok": 4,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0036",
+    "nama": "be quiet! Leadex III 750W 80+ Gold (Full Modular)",
+    "brand": "be quiet!",
+    "kategori": "psu",
+    "harga": 1920000,
+    "stok": 33,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "watt": 750,
+      "efficiency": "80+ Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "PSU-0037",
+    "nama": "Cooler Master Hydro G 450W 80+ White (Non Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 510000,
+    "stok": 25,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "watt": 450,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0038",
+    "nama": "Super Flower Leadex III 500W 80+ White (Non Modular)",
+    "brand": "Super Flower",
+    "kategori": "psu",
+    "harga": 460000,
+    "stok": 17,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "watt": 500,
+      "efficiency": "80+ White",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0039",
+    "nama": "Corsair Pure Power 550W 80+ Bronze (Non Modular)",
+    "brand": "Corsair",
+    "kategori": "psu",
+    "harga": 640000,
+    "stok": 7,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 550,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "PSU-0040",
+    "nama": "Cooler Master Focus GX 650W 80+ Bronze (Non Modular)",
+    "brand": "Cooler Master",
+    "kategori": "psu",
+    "harga": 760000,
+    "stok": 24,
+    "garansi_bulan": 84,
+    "spesifikasi": {
+      "watt": 650,
+      "efficiency": "80+ Bronze",
+      "modular": "non",
+      "form_factor": "ATX"
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  }
+]

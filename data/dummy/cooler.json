@@ -1,0 +1,780 @@
+[
+  {
+    "part_id": "COL-0001",
+    "nama": "Corsair AG200 ARGB (Air Cooler)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 240000,
+    "stok": 10,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 120,
+      "height_mm": 126,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0002",
+    "nama": "be quiet! AK400 (Air Cooler)",
+    "brand": "be quiet!",
+    "kategori": "cooler",
+    "harga": 270000,
+    "stok": 30,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 161,
+      "height_mm": 151,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0003",
+    "nama": "be quiet! AK620 (Air Cooler)",
+    "brand": "be quiet!",
+    "kategori": "cooler",
+    "harga": 650000,
+    "stok": 27,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 221,
+      "height_mm": 158,
+      "radiator_mm": null
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "COL-0004",
+    "nama": "Arctic MasterLiquid 240L ARGB (Liquid AIO)",
+    "brand": "Arctic",
+    "kategori": "cooler",
+    "harga": 1200000,
+    "stok": 30,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 222,
+      "height_mm": null,
+      "radiator_mm": 240
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0005",
+    "nama": "Cooler Master Dashflow 360 ARGB (Liquid AIO)",
+    "brand": "Cooler Master",
+    "kategori": "cooler",
+    "harga": 1300000,
+    "stok": 19,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 268,
+      "height_mm": null,
+      "radiator_mm": 360
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0006",
+    "nama": "Arctic SE-903 (Air Cooler)",
+    "brand": "Arctic",
+    "kategori": "cooler",
+    "harga": 230000,
+    "stok": 24,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 129,
+      "height_mm": 142,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0007",
+    "nama": "Corsair SE-224-XTS ARGB (Air Cooler)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 270000,
+    "stok": 3,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 157,
+      "height_mm": 152,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0008",
+    "nama": "Corsair Dark Rock 4 (Air Cooler)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 1130000,
+    "stok": 17,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 254,
+      "height_mm": 161,
+      "radiator_mm": null
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "COL-0009",
+    "nama": "DeepCool LE520 ARGB (Liquid AIO)",
+    "brand": "DeepCool",
+    "kategori": "cooler",
+    "harga": 1170000,
+    "stok": 13,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 257,
+      "height_mm": null,
+      "radiator_mm": 240
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0010",
+    "nama": "be quiet! Dashflow 360 (Liquid AIO)",
+    "brand": "be quiet!",
+    "kategori": "cooler",
+    "harga": 1210000,
+    "stok": 11,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 313,
+      "height_mm": null,
+      "radiator_mm": 280
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "COL-0011",
+    "nama": "Corsair Hyper H410R (Air Cooler)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 130000,
+    "stok": 3,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 95,
+      "height_mm": 127,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0012",
+    "nama": "be quiet! Hyper 212 (Air Cooler)",
+    "brand": "be quiet!",
+    "kategori": "cooler",
+    "harga": 450000,
+    "stok": 22,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 152,
+      "height_mm": 155,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0013",
+    "nama": "Thermalright Dark Rock 4 (Air Cooler)",
+    "brand": "Thermalright",
+    "kategori": "cooler",
+    "harga": 1070000,
+    "stok": 25,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 257,
+      "height_mm": 166,
+      "radiator_mm": null
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "COL-0014",
+    "nama": "ID-Cooling Frostflow X 240 ARGB (Liquid AIO)",
+    "brand": "ID-Cooling",
+    "kategori": "cooler",
+    "harga": 1240000,
+    "stok": 29,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 261,
+      "height_mm": null,
+      "radiator_mm": 240
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0015",
+    "nama": "be quiet! LT720 ARGB (Liquid AIO)",
+    "brand": "be quiet!",
+    "kategori": "cooler",
+    "harga": 1320000,
+    "stok": 21,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 268,
+      "height_mm": null,
+      "radiator_mm": 360
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0016",
+    "nama": "Thermalright AG200 (Air Cooler)",
+    "brand": "Thermalright",
+    "kategori": "cooler",
+    "harga": 150000,
+    "stok": 16,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 126,
+      "height_mm": 126,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0017",
+    "nama": "Thermalright SE-224-XTS ARGB (Air Cooler)",
+    "brand": "Thermalright",
+    "kategori": "cooler",
+    "harga": 430000,
+    "stok": 23,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "LGA1200",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 151,
+      "height_mm": 152,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0018",
+    "nama": "Noctua Peerless Assassin 120 (Air Cooler)",
+    "brand": "Noctua",
+    "kategori": "cooler",
+    "harga": 1020000,
+    "stok": 5,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "LGA1200",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 248,
+      "height_mm": 162,
+      "radiator_mm": null
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "COL-0019",
+    "nama": "Arctic LE520 (Liquid AIO)",
+    "brand": "Arctic",
+    "kategori": "cooler",
+    "harga": 930000,
+    "stok": 32,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5"
+      ],
+      "tdp_support_watt": 230,
+      "height_mm": null,
+      "radiator_mm": 240
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "COL-0020",
+    "nama": "Corsair LS720 ARGB (Liquid AIO)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 1170000,
+    "stok": 23,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "LGA1200",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 316,
+      "height_mm": null,
+      "radiator_mm": 280
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0021",
+    "nama": "Arctic SE-903 V2 (Air Cooler)",
+    "brand": "Arctic",
+    "kategori": "cooler",
+    "harga": 200000,
+    "stok": 32,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 122,
+      "height_mm": 135,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0022",
+    "nama": "Thermalright Hyper 212 ARGB (Air Cooler)",
+    "brand": "Thermalright",
+    "kategori": "cooler",
+    "harga": 310000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 188,
+      "height_mm": 155,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0023",
+    "nama": "Cooler Master AK620 ARGB (Air Cooler)",
+    "brand": "Cooler Master",
+    "kategori": "cooler",
+    "harga": 640000,
+    "stok": 29,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 238,
+      "height_mm": 165,
+      "radiator_mm": null
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0024",
+    "nama": "Corsair LE520 ARGB (Liquid AIO)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 1070000,
+    "stok": 32,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 239,
+      "height_mm": null,
+      "radiator_mm": 240
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0025",
+    "nama": "Arctic Frozen Notte 360 (Liquid AIO)",
+    "brand": "Arctic",
+    "kategori": "cooler",
+    "harga": 1090000,
+    "stok": 13,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "LGA1200",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 316,
+      "height_mm": null,
+      "radiator_mm": 360
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "COL-0026",
+    "nama": "Arctic Hyper H410R ARGB (Air Cooler)",
+    "brand": "Arctic",
+    "kategori": "cooler",
+    "harga": 190000,
+    "stok": 19,
+    "garansi_bulan": 12,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "LGA1200",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 104,
+      "height_mm": 139,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office",
+      "rgb"
+    ]
+  },
+  {
+    "part_id": "COL-0027",
+    "nama": "ID-Cooling AK400 (Air Cooler)",
+    "brand": "ID-Cooling",
+    "kategori": "cooler",
+    "harga": 400000,
+    "stok": 35,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5"
+      ],
+      "tdp_support_watt": 218,
+      "height_mm": 153,
+      "radiator_mm": null
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "COL-0028",
+    "nama": "Corsair Dark Rock 4 V2 (Air Cooler)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 1090000,
+    "stok": 34,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "air",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 227,
+      "height_mm": 164,
+      "radiator_mm": null
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "COL-0029",
+    "nama": "Corsair LE520 (Liquid AIO)",
+    "brand": "Corsair",
+    "kategori": "cooler",
+    "harga": 810000,
+    "stok": 29,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700"
+      ],
+      "tdp_support_watt": 272,
+      "height_mm": null,
+      "radiator_mm": 240
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "COL-0030",
+    "nama": "Thermalright Liquid Freezer 360 ARGB (Liquid AIO)",
+    "brand": "Thermalright",
+    "kategori": "cooler",
+    "harga": 1090000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "AIO",
+      "socket_support": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1200"
+      ],
+      "tdp_support_watt": 293,
+      "height_mm": null,
+      "radiator_mm": 360
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "rgb"
+    ]
+  }
+]

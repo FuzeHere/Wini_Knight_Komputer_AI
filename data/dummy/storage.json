@@ -1,0 +1,1242 @@
+[
+  {
+    "part_id": "STO-0001",
+    "nama": "Kingston NV2 256GB NVMe",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 470000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 256,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2974,
+      "write_mbps": 2177
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0002",
+    "nama": "Crucial 990 Pro 512GB NVMe",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 570000,
+    "stok": 7,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2875,
+      "write_mbps": 2895
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0003",
+    "nama": "Samsung SN770 512GB NVMe",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 820000,
+    "stok": 4,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 6529,
+      "write_mbps": 3881
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0004",
+    "nama": "ADATA NV2 1TB NVMe",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 820000,
+    "stok": 8,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2791,
+      "write_mbps": 2930
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0005",
+    "nama": "Lexar SN770 1TB NVMe",
+    "brand": "Lexar",
+    "kategori": "storage",
+    "harga": 1730000,
+    "stok": 14,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 6354,
+      "write_mbps": 4865
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0006",
+    "nama": "Lexar 990 Pro 2TB NVMe",
+    "brand": "Lexar",
+    "kategori": "storage",
+    "harga": 2640000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 6208,
+      "write_mbps": 6825
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "STO-0007",
+    "nama": "Crucial BX500 256GB SATA SSD",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 370000,
+    "stok": 27,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 256,
+      "interface": "SATA III",
+      "read_mbps": 532,
+      "write_mbps": 461
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0008",
+    "nama": "WD SU650 512GB SATA SSD",
+    "brand": "WD",
+    "kategori": "storage",
+    "harga": 600000,
+    "stok": 10,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 512,
+      "interface": "SATA III",
+      "read_mbps": 540,
+      "write_mbps": 491
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0009",
+    "nama": "Samsung A400 1TB SATA SSD",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 950000,
+    "stok": 19,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 539,
+      "write_mbps": 517
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0010",
+    "nama": "Samsung WD Black 1TB HDD",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 810000,
+    "stok": 5,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 167,
+      "write_mbps": 179
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0011",
+    "nama": "ADATA WD Blue 2TB HDD",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 1110000,
+    "stok": 21,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 2000,
+      "interface": "SATA III",
+      "read_mbps": 187,
+      "write_mbps": 210
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0012",
+    "nama": "ADATA WD Black 4TB HDD",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 1850000,
+    "stok": 10,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 4000,
+      "interface": "SATA III",
+      "read_mbps": 189,
+      "write_mbps": 199
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0013",
+    "nama": "Seagate Legend 850 256GB NVMe",
+    "brand": "Seagate",
+    "kategori": "storage",
+    "harga": 430000,
+    "stok": 15,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 256,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2167,
+      "write_mbps": 2276
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0014",
+    "nama": "Lexar NM790 512GB NVMe",
+    "brand": "Lexar",
+    "kategori": "storage",
+    "harga": 670000,
+    "stok": 9,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 3435,
+      "write_mbps": 2214
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0015",
+    "nama": "Kingston SN770 512GB NVMe",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 780000,
+    "stok": 9,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5341,
+      "write_mbps": 4968
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0016",
+    "nama": "Lexar SN580 1TB NVMe",
+    "brand": "Lexar",
+    "kategori": "storage",
+    "harga": 1210000,
+    "stok": 5,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2635,
+      "write_mbps": 3051
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0017",
+    "nama": "TeamGroup MP44L 1TB NVMe",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 1500000,
+    "stok": 21,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5089,
+      "write_mbps": 5821
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0018",
+    "nama": "ADATA NV2 2TB NVMe",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 2670000,
+    "stok": 4,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 6411,
+      "write_mbps": 4761
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "STO-0019",
+    "nama": "Samsung 870 EVO 256GB SATA SSD",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 420000,
+    "stok": 20,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 256,
+      "interface": "SATA III",
+      "read_mbps": 511,
+      "write_mbps": 437
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0020",
+    "nama": "TeamGroup A400 512GB SATA SSD",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 680000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 512,
+      "interface": "SATA III",
+      "read_mbps": 525,
+      "write_mbps": 529
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0021",
+    "nama": "Kingston WD Green 1TB SATA SSD",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 1140000,
+    "stok": 27,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 534,
+      "write_mbps": 526
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0022",
+    "nama": "Crucial Barracuda 1TB HDD",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 840000,
+    "stok": 31,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 206,
+      "write_mbps": 184
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0023",
+    "nama": "TeamGroup IronWolf 2TB HDD",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 1280000,
+    "stok": 24,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 2000,
+      "interface": "SATA III",
+      "read_mbps": 197,
+      "write_mbps": 182
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0024",
+    "nama": "WD Barracuda 4TB HDD",
+    "brand": "WD",
+    "kategori": "storage",
+    "harga": 1980000,
+    "stok": 3,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 4000,
+      "interface": "SATA III",
+      "read_mbps": 193,
+      "write_mbps": 174
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0025",
+    "nama": "WD NV2 256GB NVMe",
+    "brand": "WD",
+    "kategori": "storage",
+    "harga": 390000,
+    "stok": 5,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 256,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2090,
+      "write_mbps": 2023
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0026",
+    "nama": "Lexar 980 Pro 512GB NVMe",
+    "brand": "Lexar",
+    "kategori": "storage",
+    "harga": 630000,
+    "stok": 5,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 3431,
+      "write_mbps": 2392
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0027",
+    "nama": "Crucial P3 Plus 512GB NVMe",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 880000,
+    "stok": 22,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5736,
+      "write_mbps": 5294
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0028",
+    "nama": "Kingston NM790 1TB NVMe",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 920000,
+    "stok": 5,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 3471,
+      "write_mbps": 2358
+    },
+    "tags": [
+      "budget",
+      "office",
+      "gaming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0029",
+    "nama": "TeamGroup NM790 1TB NVMe",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 1450000,
+    "stok": 26,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 6305,
+      "write_mbps": 5905
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0030",
+    "nama": "TeamGroup SN770 2TB NVMe",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 2180000,
+    "stok": 32,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5923,
+      "write_mbps": 5731
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0031",
+    "nama": "Kingston SU650 256GB SATA SSD",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 410000,
+    "stok": 28,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 256,
+      "interface": "SATA III",
+      "read_mbps": 533,
+      "write_mbps": 437
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0032",
+    "nama": "TeamGroup BX500 512GB SATA SSD",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 510000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 512,
+      "interface": "SATA III",
+      "read_mbps": 543,
+      "write_mbps": 471
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0033",
+    "nama": "Crucial 870 EVO 1TB SATA SSD",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 910000,
+    "stok": 4,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 536,
+      "write_mbps": 528
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0034",
+    "nama": "Crucial IronWolf 1TB HDD",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 700000,
+    "stok": 21,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 173,
+      "write_mbps": 162
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0035",
+    "nama": "WD IronWolf 2TB HDD",
+    "brand": "WD",
+    "kategori": "storage",
+    "harga": 1320000,
+    "stok": 15,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 2000,
+      "interface": "SATA III",
+      "read_mbps": 195,
+      "write_mbps": 205
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0036",
+    "nama": "Seagate WD Black 4TB HDD",
+    "brand": "Seagate",
+    "kategori": "storage",
+    "harga": 1700000,
+    "stok": 24,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 4000,
+      "interface": "SATA III",
+      "read_mbps": 196,
+      "write_mbps": 193
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0037",
+    "nama": "Lexar MP44L 256GB NVMe",
+    "brand": "Lexar",
+    "kategori": "storage",
+    "harga": 340000,
+    "stok": 32,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 256,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2416,
+      "write_mbps": 1959
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0038",
+    "nama": "Seagate Legend 850 512GB NVMe",
+    "brand": "Seagate",
+    "kategori": "storage",
+    "harga": 490000,
+    "stok": 11,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2934,
+      "write_mbps": 2933
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0039",
+    "nama": "TeamGroup 990 Pro 512GB NVMe",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 710000,
+    "stok": 26,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5506,
+      "write_mbps": 4522
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0040",
+    "nama": "Seagate 990 Pro 1TB NVMe",
+    "brand": "Seagate",
+    "kategori": "storage",
+    "harga": 1150000,
+    "stok": 33,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2672,
+      "write_mbps": 2721
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0041",
+    "nama": "Kingston SN770 1TB NVMe",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 1630000,
+    "stok": 5,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5138,
+      "write_mbps": 4504
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0042",
+    "nama": "Samsung NV2 2TB NVMe",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 2300000,
+    "stok": 16,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5618,
+      "write_mbps": 4537
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming"
+    ]
+  },
+  {
+    "part_id": "STO-0043",
+    "nama": "Crucial GX2 256GB SATA SSD",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 350000,
+    "stok": 32,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 256,
+      "interface": "SATA III",
+      "read_mbps": 531,
+      "write_mbps": 422
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0044",
+    "nama": "Samsung GX2 512GB SATA SSD",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 580000,
+    "stok": 0,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 512,
+      "interface": "SATA III",
+      "read_mbps": 537,
+      "write_mbps": 528
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0045",
+    "nama": "ADATA 870 EVO 1TB SATA SSD",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 1000000,
+    "stok": 29,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 533,
+      "write_mbps": 486
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0046",
+    "nama": "Kingston WD Blue 1TB HDD",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 700000,
+    "stok": 24,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 210,
+      "write_mbps": 175
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0047",
+    "nama": "WD WD Black 2TB HDD",
+    "brand": "WD",
+    "kategori": "storage",
+    "harga": 1330000,
+    "stok": 17,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 2000,
+      "interface": "SATA III",
+      "read_mbps": 194,
+      "write_mbps": 189
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0048",
+    "nama": "WD Barracuda 4TB HDD (SATA III) #2",
+    "brand": "WD",
+    "kategori": "storage",
+    "harga": 1510000,
+    "stok": 32,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 4000,
+      "interface": "SATA III",
+      "read_mbps": 220,
+      "write_mbps": 170
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  },
+  {
+    "part_id": "STO-0049",
+    "nama": "Kingston SN580 256GB NVMe",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 400000,
+    "stok": 23,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 256,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2195,
+      "write_mbps": 2281
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0050",
+    "nama": "Samsung 980 Pro 512GB NVMe",
+    "brand": "Samsung",
+    "kategori": "storage",
+    "harga": 540000,
+    "stok": 32,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2495,
+      "write_mbps": 1952
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0051",
+    "nama": "ADATA NM790 512GB NVMe",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 880000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 512,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 4564,
+      "write_mbps": 5469
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0052",
+    "nama": "Crucial SN770 1TB NVMe",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 1140000,
+    "stok": 27,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 3.0 x4",
+      "read_mbps": 2806,
+      "write_mbps": 2332
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0053",
+    "nama": "Crucial Legend 850 1TB NVMe",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 1590000,
+    "stok": 26,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5573,
+      "write_mbps": 4521
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0054",
+    "nama": "Seagate NV2 2TB NVMe",
+    "brand": "Seagate",
+    "kategori": "storage",
+    "harga": 1960000,
+    "stok": 6,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "NVMe",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7439,
+      "write_mbps": 6124
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "editing"
+    ]
+  },
+  {
+    "part_id": "STO-0055",
+    "nama": "Seagate 870 EVO 256GB SATA SSD",
+    "brand": "Seagate",
+    "kategori": "storage",
+    "harga": 380000,
+    "stok": 30,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 256,
+      "interface": "SATA III",
+      "read_mbps": 514,
+      "write_mbps": 465
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0056",
+    "nama": "TeamGroup SU650 512GB SATA SSD",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 490000,
+    "stok": 26,
+    "garansi_bulan": 24,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 512,
+      "interface": "SATA III",
+      "read_mbps": 559,
+      "write_mbps": 497
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0057",
+    "nama": "Crucial WD Green 1TB SATA SSD",
+    "brand": "Crucial",
+    "kategori": "storage",
+    "harga": 830000,
+    "stok": 26,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "SATA_SSD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 555,
+      "write_mbps": 520
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0058",
+    "nama": "Kingston IronWolf 1TB HDD",
+    "brand": "Kingston",
+    "kategori": "storage",
+    "harga": 730000,
+    "stok": 2,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 188,
+      "write_mbps": 173
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0059",
+    "nama": "ADATA Barracuda 2TB HDD",
+    "brand": "ADATA",
+    "kategori": "storage",
+    "harga": 1000000,
+    "stok": 30,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 2000,
+      "interface": "SATA III",
+      "read_mbps": 215,
+      "write_mbps": 202
+    },
+    "tags": [
+      "budget",
+      "office"
+    ]
+  },
+  {
+    "part_id": "STO-0060",
+    "nama": "TeamGroup Barracuda 4TB HDD",
+    "brand": "TeamGroup",
+    "kategori": "storage",
+    "harga": 1470000,
+    "stok": 7,
+    "garansi_bulan": 60,
+    "spesifikasi": {
+      "type": "HDD",
+      "capacity_gb": 4000,
+      "interface": "SATA III",
+      "read_mbps": 218,
+      "write_mbps": 220
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming"
+    ]
+  }
+]

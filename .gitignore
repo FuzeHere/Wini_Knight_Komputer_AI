@@ -1,0 +1,14 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+data/db/*.db
+data/vectorstore/
+.venv/
+.pytest_cache/
+.agents/
+.claude/
+AGENT_INSTRUCTION.md
+*.egg-info/
+~$*.xlsx
+~$*.xls

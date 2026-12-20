@@ -1,0 +1,1548 @@
+[
+  {
+    "part_id": "MB-0001",
+    "nama": "MSI MPG Edge A520 ATX DDR4",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 960000,
+    "stok": 8,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "A520",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0002",
+    "nama": "MSI MAG Tomahawk B450M-DDR4",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 1330000,
+    "stok": 4,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B450",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0003",
+    "nama": "ASUS ROG Strix B550 ATX DDR4",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 2560000,
+    "stok": 32,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0004",
+    "nama": "ASRock Phantom Gaming X570M-DDR4 WiFi",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 4010000,
+    "stok": 6,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "X570",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0005",
+    "nama": "ASRock Phantom Gaming A620 ATX DDR5",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 1520000,
+    "stok": 21,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "A620",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0006",
+    "nama": "ASUS TUF Gaming B650 ATX DDR5 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 3640000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 4
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0007",
+    "nama": "ASRock Phantom Gaming X670M-DDR5 WiFi",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 4380000,
+    "stok": 5,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "X670",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0008",
+    "nama": "Biostar Valkyrie H510 ITX DDR4 WiFi",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 980000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "H510",
+      "form_factor": "ITX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": true,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0009",
+    "nama": "MSI MAG Mortar B560M-DDR4",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 1790000,
+    "stok": 4,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "B560",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0010",
+    "nama": "MSI MAG Tomahawk H610 ATX DDR4",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 1360000,
+    "stok": 14,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "H610",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0011",
+    "nama": "ASRock HDV B660 ATX DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 1550000,
+    "stok": 21,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B660",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0012",
+    "nama": "Biostar Valkyrie B760M-DDR5 WiFi",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 2370000,
+    "stok": 19,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0013",
+    "nama": "Biostar Valkyrie Z690M-DDR5 WiFi",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 4410000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z690",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0014",
+    "nama": "ASUS Prime Z790 ITX DDR5",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 4210000,
+    "stok": 19,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z790",
+      "form_factor": "ITX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 2,
+      "max_ram_gb": 96,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0015",
+    "nama": "Biostar MH A520M-DDR4",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1200000,
+    "stok": 29,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "A520",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0016",
+    "nama": "ASRock HDV B450M-DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 1300000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B450",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0017",
+    "nama": "ASRock Phantom Gaming B550 ATX DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 1310000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 4
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0018",
+    "nama": "Gigabyte UD X570 ATX DDR4",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 3350000,
+    "stok": 28,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "X570",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0019",
+    "nama": "ASUS TUF Gaming A620 ATX DDR5",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 2010000,
+    "stok": 10,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "A620",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 3
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0020",
+    "nama": "Gigabyte AORUS Elite B650M-DDR5",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 3140000,
+    "stok": 12,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0021",
+    "nama": "Gigabyte UD X670M-DDR5",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 4830000,
+    "stok": 9,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "X670",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0022",
+    "nama": "MSI MPG Edge H510 ATX DDR4",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 1150000,
+    "stok": 17,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "H510",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0023",
+    "nama": "ASRock Pro4 B560M-DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 1850000,
+    "stok": 6,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "B560",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0024",
+    "nama": "Gigabyte AORUS Elite H610 ITX DDR4",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 1440000,
+    "stok": 21,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "H610",
+      "form_factor": "ITX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0025",
+    "nama": "Biostar Valkyrie B660 ATX DDR5",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1930000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B660",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 3
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0026",
+    "nama": "ASRock Steel Legend B760 ITX DDR4 WiFi",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 2500000,
+    "stok": 28,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "form_factor": "ITX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0027",
+    "nama": "ASUS ROG Strix Z690 ATX DDR5",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 4380000,
+    "stok": 11,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z690",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 3
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0028",
+    "nama": "ASRock HDV Z790 ATX DDR5 WiFi",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 4930000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z790",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0029",
+    "nama": "ASRock HDV A520M-DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 740000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "A520",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0030",
+    "nama": "Gigabyte AORUS Elite B450 ATX DDR4",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 1090000,
+    "stok": 33,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B450",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 4
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0031",
+    "nama": "Biostar MH B550M-DDR4",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1680000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0032",
+    "nama": "ASRock HDV X570M-DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 3750000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "X570",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0033",
+    "nama": "ASUS ROG Strix A620M-DDR5 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 2020000,
+    "stok": 13,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "A620",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0034",
+    "nama": "MSI MAG Mortar B650 ATX DDR5 WiFi",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 2710000,
+    "stok": 11,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 4
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0035",
+    "nama": "MSI MPG Edge X670M-DDR5",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 4810000,
+    "stok": 20,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "X670",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0036",
+    "nama": "Biostar MH H510M-DDR4",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1000000,
+    "stok": 29,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "H510",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0037",
+    "nama": "Gigabyte AORUS Elite B560M-DDR4",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 1580000,
+    "stok": 24,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "B560",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0038",
+    "nama": "Biostar Racing H610M-DDR4",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1190000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "H610",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0039",
+    "nama": "ASUS ProArt B660 ATX DDR5 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 1960000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B660",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 3
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0040",
+    "nama": "MSI PRO B760M-DDR4 WiFi",
+    "brand": "MSI",
+    "kategori": "motherboard",
+    "harga": 2840000,
+    "stok": 7,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0041",
+    "nama": "Gigabyte Gaming X Z690M-DDR5 WiFi",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 3820000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z690",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0042",
+    "nama": "Biostar Racing Z790M-DDR5",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 4040000,
+    "stok": 23,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z790",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0043",
+    "nama": "ASUS ProArt A520M-DDR4",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 1170000,
+    "stok": 27,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "A520",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0044",
+    "nama": "Biostar Racing B450 ATX DDR4 WiFi",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1090000,
+    "stok": 18,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B450",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": true,
+      "m2_slots": 4
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0045",
+    "nama": "Biostar Racing B550M-DDR4 WiFi",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1490000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0046",
+    "nama": "Biostar MH X570 ATX DDR4 WiFi",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 2980000,
+    "stok": 10,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "X570",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": true,
+      "m2_slots": 4
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0047",
+    "nama": "ASUS Prime A620 ITX DDR5 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 1790000,
+    "stok": 26,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "A620",
+      "form_factor": "ITX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 2,
+      "max_ram_gb": 96,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0048",
+    "nama": "ASRock Steel Legend B650 ATX DDR5",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 3210000,
+    "stok": 28,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "form_factor": "ATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 3
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0049",
+    "nama": "Gigabyte UD X670M-DDR5 WiFi",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 4120000,
+    "stok": 25,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM5",
+      "chipset": "X670",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "am5",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0050",
+    "nama": "Biostar Valkyrie H510M-DDR4",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 1230000,
+    "stok": 31,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "H510",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0051",
+    "nama": "ASUS TUF Gaming B560M-DDR4",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 2090000,
+    "stok": 15,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1200",
+      "chipset": "B560",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1200",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0052",
+    "nama": "ASUS TUF Gaming H610 ATX DDR4 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 1610000,
+    "stok": 2,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "H610",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": true,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0053",
+    "nama": "Gigabyte DS3H B660 ATX DDR4",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 2380000,
+    "stok": 0,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B660",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0054",
+    "nama": "ASUS ROG Strix B760 ATX DDR4 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 1940000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": true,
+      "m2_slots": 3
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0055",
+    "nama": "ASUS Prime Z690M-DDR5 WiFi",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 3910000,
+    "stok": 16,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z690",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": true,
+      "m2_slots": 2
+    },
+    "tags": [
+      "highend",
+      "gaming",
+      "editing",
+      "streaming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0056",
+    "nama": "Biostar MH Z790M-DDR5",
+    "brand": "Biostar",
+    "kategori": "motherboard",
+    "harga": 3310000,
+    "stok": 27,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "LGA1700",
+      "chipset": "Z790",
+      "form_factor": "mATX",
+      "ddr_type": "DDR5",
+      "max_ram_slots": 4,
+      "max_ram_gb": 192,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "lga1700",
+      "ddr5"
+    ]
+  },
+  {
+    "part_id": "MB-0057",
+    "nama": "ASRock HDV A520 ATX DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 1190000,
+    "stok": 11,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "A520",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 2,
+      "max_ram_gb": 64,
+      "wifi": false,
+      "m2_slots": 1
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0058",
+    "nama": "ASUS TUF Gaming B450 ATX DDR4",
+    "brand": "ASUS",
+    "kategori": "motherboard",
+    "harga": 1040000,
+    "stok": 35,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B450",
+      "form_factor": "ATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 4
+    },
+    "tags": [
+      "budget",
+      "office",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0059",
+    "nama": "Gigabyte AORUS Elite B550M-DDR4",
+    "brand": "Gigabyte",
+    "kategori": "motherboard",
+    "harga": 2530000,
+    "stok": 15,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "ddr4"
+    ]
+  },
+  {
+    "part_id": "MB-0060",
+    "nama": "ASRock Phantom Gaming X570M-DDR4",
+    "brand": "ASRock",
+    "kategori": "motherboard",
+    "harga": 2940000,
+    "stok": 22,
+    "garansi_bulan": 36,
+    "spesifikasi": {
+      "socket": "AM4",
+      "chipset": "X570",
+      "form_factor": "mATX",
+      "ddr_type": "DDR4",
+      "max_ram_slots": 4,
+      "max_ram_gb": 128,
+      "wifi": false,
+      "m2_slots": 2
+    },
+    "tags": [
+      "midrange",
+      "gaming",
+      "programming",
+      "am4",
+      "ddr4"
+    ]
+  }
+]

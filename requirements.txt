@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+langchain-ollama
+langchain-google-genai
+chromadb
+sentence-transformers
+pandas
+openpyxl
+reportlab
+python-dotenv
+faker
+pytest
+numpy
